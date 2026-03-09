@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BoostUpZone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Splash -->
+<div id="splash">
+<div class="logo">BOOSTUPZONE</div>
+</div>
+
+<!-- Реєстрація -->
+<div id="authModal" class="authModal">
+
+<div class="authBox">
+
+<h2>Створити акаунт</h2>
+
+<input id="username" placeholder="Ім'я">
+
+<input id="email" placeholder="Email">
+
+<input id="password" type="password" placeholder="Пароль">
+
+<button onclick="register()">Зареєструватися</button>
+
+<button class="closeBtn" onclick="closeAuth()">Закрити</button>
+
+</div>
+
+</div>
+
+<div class="app">
+
+<header class="topbar">
+
+<div class="brand">
+🚀 BoostUpZone
+</div>
+
+<nav class="menu">
+
+<button onclick="openCategory('🎮 Ігри')">Ігри</button>
+<button onclick="openCategory('🎵 Музика')">Музика</button>
+<button onclick="openCategory('⚽ Спорт')">Спорт</button>
+<button onclick="openAuth()">👤</button>
+
+</nav>
+
+</header>
+
+<main id="page">
+
+<div class="welcome">
+
+<h1>BoostUpZone Marketplace</h1>
+<p>Вибери категорію зверху</p>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
